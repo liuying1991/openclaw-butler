@@ -1,0 +1,82 @@
+{
+  "timestamp": "2026-02-16 18:33:13",
+  "results": [
+    {
+      "name": "文件管理能力",
+      "scores": {
+        "openclaw": 60,
+        "opensource": 75,
+        "fusion": 100
+      },
+      "winner": [
+        "fusion"
+      ],
+      "fusion_wins": true
+    },
+    {
+      "name": "系统监控能力",
+      "scores": {
+        "openclaw": 60,
+        "opensource": 85,
+        "fusion": 100
+      },
+      "winner": [
+        "fusion"
+      ],
+      "fusion_wins": true
+    },
+    {
+      "name": "自动化任务能力",
+      "scores": {
+        "openclaw": 50,
+        "opensource": 70,
+        "fusion": 100
+      },
+      "winner": [
+        "fusion"
+      ],
+      "fusion_wins": true
+    },
+    {
+      "name": "网络操作能力",
+      "scores": {
+        "openclaw": 50,
+        "opensource": 80,
+        "fusion": 85
+      },
+      "winner": [
+        "fusion"
+      ],
+      "fusion_wins": true
+    },
+    {
+      "name": "文件备份能力",
+      "scores": {
+        "openclaw": 40,
+        "opensource": 70,
+        "fusion": 100
+      },
+      "winner": [
+        "fusion"
+      ],
+      "fusion_wins": true
+    },
+    {
+      "name": "综合报告能力",
+      "scores": {
+        "openclaw": 50,
+        "opensource": 65,
+        "fusion": 100
+      },
+      "winner": [
+        "fusion"
+      ],
+      "fusion_wins": true
+    }
+  ],
+  "total_scores": {
+    "openclaw": 310,
+    "opensource": 445,
+    "fusion": 585
+  }
+}
